@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+checkpoints/
+*.ckpt
+data.zip
+*.zip
+lightning_logs/
+PlankAssembly/data/
+PlankAssembly/rendered_svg*/
+PlankAssembly/.git/
+
+# Temp files
+tmpclaude-*
+*.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.obj
+*.stl
+*.dxf
+
+# Miniconda installer
+miniconda.exe
+
+# PlankAssembly (will be cloned separately)
+PlankAssembly/
+
+# Windows special files
+nul

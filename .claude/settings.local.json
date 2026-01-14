@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Bash(curl:*)",
+      "Bash(start /wait \"\" \"E:\\\\furniture-2d-to-3d-ai\\\\miniconda.exe\" /InstallationType=JustMe /RegisterPython=0 /AddToPath=1 /S /D=C:Miniconda3)",
+      "Bash(C:Miniconda3Scriptsconda.exe --version)",
+      "Bash(cmd /c \"C:\\\\Miniconda3\\\\Scripts\\\\conda.exe --version\")",
+      "Bash(dir:*)",
+      "Bash(cmd /c \"dir C:\\\\Users\\\\Admin\\\\miniconda3\")",
+      "Bash(cmd /c \"dir C:\\\\Users\\\\Admin\\\\miniconda3 & dir C:\\\\Miniconda3 & dir C:\\\\ProgramData\\\\miniconda3\")",
+      "Bash(pip --version:*)",
+      "Bash(pip install:*)",
+      "Bash(git init:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
