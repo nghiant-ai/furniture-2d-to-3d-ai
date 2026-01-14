@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  plankassembly:
+    build: .
+    volumes:
+      - ./PlankAssembly/data:/app/PlankAssembly/data
+      - ./PlankAssembly/lightning_logs:/app/PlankAssembly/lightning_logs
+      - ./checkpoints:/app/checkpoints
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: >
+      conda run -n plankassembly python trainer_complete.py test
+      --config configs/train_complete.yaml
+      --ckpt_path /app/checkpoints/complete.ckpt
+      --trainer.devices 1

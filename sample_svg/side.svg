@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="100%" version="1.1" viewBox="-1,-1,2,2" width="100%">
+  <defs/>
+  <line fill="none" stroke="black" stroke-width="0.5" x1="-0.18" x2="0.227" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-width="0.5" x1="0.227" x2="0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-width="0.5" x1="-0.18" x2="0.227" y1="0.781" y2="0.781"/>
+  <line fill="none" stroke="black" stroke-width="0.5" x1="-0.227" x2="-0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-width="0.5" x1="-0.227" x2="-0.18" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-width="0.5" x1="-0.18" x2="-0.18" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-width="0.5" x1="-0.227" x2="-0.18" y1="0.781" y2="0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="-0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="0.227" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="0.227" x2="0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="0.227" y1="0.781" y2="0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="-0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="0.227" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="0.227" x2="0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="0.227" y1="0.781" y2="0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="-0.211" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="0.227" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="0.227" x2="0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="0.227" y1="0.781" y2="0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="-0.211" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="-0.18" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="-0.18" y1="0.781" y2="0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="-0.211" y1="-0.767" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="0.227" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="0.227" x2="0.227" y1="-0.767" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="0.227" y1="-0.767" y2="-0.767"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="-0.211" y1="-0.767" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="0.227" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="0.227" x2="0.227" y1="-0.767" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.211" x2="0.227" y1="-0.767" y2="-0.767"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="-0.227" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="-0.18" y1="-0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.18" x2="-0.18" y1="0.781" y2="-0.781"/>
+  <line fill="none" stroke="black" stroke-dasharray="5 5" stroke-width="0.5" x1="-0.227" x2="-0.18" y1="0.781" y2="0.781"/>
+</svg>
